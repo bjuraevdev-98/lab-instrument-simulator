@@ -1,0 +1,59 @@
+{
+  "protocols": [
+    {
+      "id": "dna_extraction",
+      "name": "DNA Extraction",
+      "description": "Simulates a DNA extraction workflow using magnetic bead handling.",
+      "steps": [
+        {
+          "step_number": 1,
+          "name": "Initialize Device",
+          "action": "initialize_device",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 2,
+          "name": "Load Sample",
+          "action": "load_sample",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 3,
+          "name": "Add Binding Buffer",
+          "action": "add_binding_buffer",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 4,
+          "name": "Mix Sample",
+          "action": "mix_sample",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 5,
+          "name": "Engage Magnetic Module",
+          "action": "engage_magnet",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 6,
+          "name": "Wash Beads",
+          "action": "wash_beads",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 7,
+          "name": "Elute DNA",
+          "action": "elute_dna",
+          "duration_seconds": 1
+        },
+        {
+          "step_number": 8,
+          "name": "Complete Protocol",
+          "action": "complete_protocol",
+          "duration_seconds": 1
+        }
+      ]
+    }
+  ]
+}
