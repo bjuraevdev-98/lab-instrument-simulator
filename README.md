@@ -33,10 +33,19 @@ Protocol JSON → Protocol Engine → State Machine → Simulated Device Control
 - Python logging
 - Object-oriented design
 
-## Planned Improvements
+## Local Persistence
 
-- Add PyQt touchscreen-style UI
-- Add local run history using SQLite
-- Add more realistic error recovery
-- Add unit tests with pytest
-- Add simulated serial communication using pyserial
+The simulator uses SQLite for structured local protocol run history. This is closer to an on-device application because SQLite is embedded, file-based, and does not require a separate database server.
+
+The app stores:
+- Run ID
+- Protocol ID
+- Protocol name
+- Start time
+- End time
+- Final status
+- Completed steps
+- Total steps
+- Error message
+
+Protocol definitions are stored separately in JSON because they behave like configuration files. Detailed event logs are written to a local log file.

@@ -38,3 +38,96 @@
 2026-05-11 14:15:15,476 | INFO | Starting step 8: Complete Protocol
 2026-05-11 14:15:16,477 | INFO | Completed step 8: Complete Protocol | Result: {'action': 'complete_protocol', 'status': 'SUCCESS'}
 2026-05-11 14:15:16,478 | INFO | Completed protocol: DNA Extraction
+2026-05-11 19:40:40,937 | INFO | Loaded protocol: DNA Extraction
+2026-05-11 19:40:40,938 | INFO | Started protocol: DNA Extraction
+2026-05-11 19:40:40,939 | INFO | Starting Step 1: Initialize Device
+2026-05-11 19:40:41,940 | INFO | Completed Step 1: Initialize Device
+2026-05-11 19:40:41,943 | INFO | Starting Step 2: Load Sample
+2026-05-11 19:40:42,945 | ERROR | Simulated timeout while executing action: load_sample
+2026-05-11 19:40:51,424 | INFO | Retrying after error.
+2026-05-11 19:41:44,094 | INFO | Loaded protocol: DNA Extraction
+2026-05-11 19:41:44,095 | INFO | Started protocol: DNA Extraction
+2026-05-11 19:41:44,096 | INFO | Starting Step 1: Initialize Device
+2026-05-11 19:41:45,097 | INFO | Completed Step 1: Initialize Device
+2026-05-11 19:41:45,098 | INFO | Starting Step 2: Load Sample
+2026-05-11 19:41:46,100 | INFO | Completed Step 2: Load Sample
+2026-05-11 19:41:46,101 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-11 19:41:47,104 | ERROR | Simulated timeout while executing action: add_binding_buffer
+2026-05-11 19:42:07,177 | INFO | Loaded protocol: DNA Extraction
+2026-05-11 19:42:07,178 | INFO | Started protocol: DNA Extraction
+2026-05-11 19:42:07,178 | INFO | Starting Step 1: Initialize Device
+2026-05-11 19:42:08,181 | INFO | Completed Step 1: Initialize Device
+2026-05-11 19:42:08,181 | INFO | Starting Step 2: Load Sample
+2026-05-11 19:42:09,184 | INFO | Completed Step 2: Load Sample
+2026-05-11 19:42:09,185 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-11 19:42:10,188 | INFO | Completed Step 3: Add Binding Buffer
+2026-05-11 19:42:10,191 | INFO | Starting Step 4: Mix Sample
+2026-05-11 19:42:11,193 | INFO | Completed Step 4: Mix Sample
+2026-05-11 19:42:11,194 | INFO | Starting Step 5: Engage Magnetic Module
+2026-05-11 19:42:12,197 | INFO | Completed Step 5: Engage Magnetic Module
+2026-05-11 19:42:12,198 | INFO | Starting Step 6: Wash Beads
+2026-05-11 19:42:13,200 | INFO | Completed Step 6: Wash Beads
+2026-05-11 19:42:13,202 | INFO | Starting Step 7: Elute DNA
+2026-05-11 19:42:14,203 | INFO | Completed Step 7: Elute DNA
+2026-05-11 19:42:14,205 | INFO | Starting Step 8: Complete Protocol
+2026-05-11 19:42:15,208 | INFO | Completed Step 8: Complete Protocol
+2026-05-11 19:42:15,210 | INFO | Completed protocol: DNA Extraction
+2026-05-12 17:52:57,279 | INFO | Loaded protocol: DNA Extraction
+2026-05-12 17:52:57,280 | INFO | Started protocol: DNA Extraction
+2026-05-12 17:52:57,292 | INFO | Starting Step 1: Initialize Device
+2026-05-12 17:52:58,295 | INFO | Completed Step 1: Initialize Device
+2026-05-12 17:52:58,295 | INFO | Starting Step 2: Load Sample
+2026-05-12 17:52:59,297 | INFO | Completed Step 2: Load Sample
+2026-05-12 17:52:59,299 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-12 17:53:00,312 | ERROR | Simulated timeout while executing action: add_binding_buffer
+2026-05-12 17:53:03,814 | INFO | Retrying after error.
+2026-05-12 17:53:47,443 | INFO | Loaded protocol: DNA Extraction
+2026-05-12 17:53:47,443 | INFO | Started protocol: DNA Extraction
+2026-05-12 17:53:47,453 | INFO | Starting Step 1: Initialize Device
+2026-05-12 17:53:48,455 | INFO | Completed Step 1: Initialize Device
+2026-05-12 17:53:48,457 | INFO | Starting Step 2: Load Sample
+2026-05-12 17:53:49,459 | INFO | Completed Step 2: Load Sample
+2026-05-12 17:53:49,461 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-12 17:53:50,464 | INFO | Completed Step 3: Add Binding Buffer
+2026-05-12 17:53:50,464 | INFO | Starting Step 4: Mix Sample
+2026-05-12 17:53:51,468 | INFO | Completed Step 4: Mix Sample
+2026-05-12 17:53:51,470 | INFO | Starting Step 5: Engage Magnetic Module
+2026-05-12 17:53:52,487 | ERROR | Simulated timeout while executing action: engage_magnet
+2026-05-12 17:55:22,616 | INFO | Loaded protocol: DNA Extraction
+2026-05-12 17:55:22,616 | INFO | Started protocol: DNA Extraction
+2026-05-12 17:55:22,626 | INFO | Starting Step 1: Initialize Device
+2026-05-12 17:55:23,627 | INFO | Completed Step 1: Initialize Device
+2026-05-12 17:55:23,629 | INFO | Starting Step 2: Load Sample
+2026-05-12 17:55:24,631 | INFO | Completed Step 2: Load Sample
+2026-05-12 17:55:24,632 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-12 17:55:25,634 | INFO | Completed Step 3: Add Binding Buffer
+2026-05-12 17:55:25,635 | INFO | Starting Step 4: Mix Sample
+2026-05-12 17:55:26,640 | INFO | Completed Step 4: Mix Sample
+2026-05-12 17:55:26,640 | INFO | Starting Step 5: Engage Magnetic Module
+2026-05-12 17:55:27,643 | INFO | Completed Step 5: Engage Magnetic Module
+2026-05-12 17:55:27,645 | INFO | Starting Step 6: Wash Beads
+2026-05-12 17:55:28,647 | INFO | Completed Step 6: Wash Beads
+2026-05-12 17:55:28,648 | INFO | Starting Step 7: Elute DNA
+2026-05-12 17:55:29,652 | INFO | Completed Step 7: Elute DNA
+2026-05-12 17:55:29,653 | INFO | Starting Step 8: Complete Protocol
+2026-05-12 17:55:30,656 | INFO | Completed Step 8: Complete Protocol
+2026-05-12 17:55:30,657 | INFO | Completed protocol: DNA Extraction
+2026-05-12 20:37:11,684 | INFO | Loaded protocol: DNA Extraction
+2026-05-12 20:37:11,690 | INFO | Started protocol: DNA Extraction
+2026-05-12 20:37:11,709 | INFO | Starting Step 1: Initialize Device
+2026-05-12 20:37:12,714 | INFO | Completed Step 1: Initialize Device
+2026-05-12 20:37:12,716 | INFO | Starting Step 2: Load Sample
+2026-05-12 20:37:13,719 | INFO | Completed Step 2: Load Sample
+2026-05-12 20:37:13,720 | INFO | Starting Step 3: Add Binding Buffer
+2026-05-12 20:37:14,723 | INFO | Completed Step 3: Add Binding Buffer
+2026-05-12 20:37:14,725 | INFO | Starting Step 4: Mix Sample
+2026-05-12 20:37:15,729 | INFO | Completed Step 4: Mix Sample
+2026-05-12 20:37:15,729 | INFO | Starting Step 5: Engage Magnetic Module
+2026-05-12 20:37:16,731 | INFO | Completed Step 5: Engage Magnetic Module
+2026-05-12 20:37:16,732 | INFO | Starting Step 6: Wash Beads
+2026-05-12 20:37:17,733 | INFO | Completed Step 6: Wash Beads
+2026-05-12 20:37:17,736 | INFO | Starting Step 7: Elute DNA
+2026-05-12 20:37:18,741 | INFO | Completed Step 7: Elute DNA
+2026-05-12 20:37:18,743 | INFO | Starting Step 8: Complete Protocol
+2026-05-12 20:37:19,746 | INFO | Completed Step 8: Complete Protocol
+2026-05-12 20:37:19,746 | INFO | Completed protocol: DNA Extraction
