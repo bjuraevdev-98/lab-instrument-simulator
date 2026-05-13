@@ -49,3 +49,16 @@ The app stores:
 - Error message
 
 Protocol definitions are stored separately in JSON because they behave like configuration files. Detailed event logs are written to a local log file.
+
+## Testing
+
+The project includes basic pytest coverage for:
+
+- Valid and invalid state-machine transitions
+- SQLite run-history creation and updates
+- Protocol definition validation
+
+Tests can be run with:
+
+```bash
+pytest
